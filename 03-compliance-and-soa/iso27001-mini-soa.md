@@ -17,7 +17,7 @@ During planning, an internal stakeholder suggested copy-pasting an older 2013 te
 * **`A.5.23` cannot be excluded** because ERPNext runs on AWS Mumbai (`ap-south-1`) and Nexora evaluates cloud SaaS/hosting vendors.
 * **`A.8.8` cannot be excluded** because self-hosted open-source ERPNext receives public CVEs (`CVE-2026-72909`) with zero vendor patching SLA.
 
-This Mini-SoA documents **20 high-impact ISO/IEC 27001:2022 Annex A controls** across all four 2022 themes (**18 Applicable, 2 Justified Exclusions**), cross-linked directly to Nexora's Risk Register (`risk-register.csv`).
+This Mini-SoA documents **26 high-impact ISO/IEC 27001:2022 Annex A controls** across all four 2022 themes (**24 Applicable, 2 Justified Exclusions**), cross-linked directly to Nexora's Risk Register (`risk-register.csv`).
 
 ---
 
@@ -74,5 +74,5 @@ This Mini-SoA documents **20 high-impact ISO/IEC 27001:2022 Annex A controls** a
 ## 3. Mini-SoA Summary Totals
 
 * **Total Controls Evaluated in Mini-SoA:** **26 Controls** across all 4 ISO/IEC 27001:2022 Annex A themes
-* **Applicable Controls:** **24** *(6 Implemented · 8 In Progress · 10 Planned across Days 1–90)*
+* **Applicable Controls:** **24** *(5 Implemented · 9 In Progress · 10 Planned across Days 1–90)*
 * **Justified Exclusions:** **2** (`A.8.25`, `A.8.28` — unmodified open-source deployment with zero custom ERP coding)
